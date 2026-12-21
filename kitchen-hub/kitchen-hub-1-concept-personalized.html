@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<!--
+  Shilpa - 21-12-2026
+  KITCHEN HUB BRAND PARTNER FLYER 1 OF 3 (PERSONALIZED VERSION)
+  Open this file in a browser. Write a personal note, click Generate, then use "Copy flyer for Gmail" or "Copy HTML for SendGrid".
+  The flyer itself is the same as kitchen-hub-1-concept.html (without its "Dear friend," line, because your note gives the greeting).
+  New images (kh_brand_*) live in the images folder and only show after they are pushed to GitHub Pages.
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kitchen Hub brand flyer 1 (personalized)</title>
+<style>
+  :root {
+    --ed-bg: #EAF1F0; --ed-panel: #FFFFFF; --ed-text: #075653; --ed-muted: #547070;
+    --ed-line: #D3E3E1; --ed-focus: #087F7B; --ed-primary: #087F7B; --ed-ok: #16804A; --ed-warn: #A15C00;
+  }
+  * { box-sizing: border-box; }
+  body.ed-body { margin: 0; background: var(--ed-bg); color: var(--ed-text);
+    font-family: 'Segoe UI', system-ui, -apple-system, Arial, sans-serif; font-size: 14px; }
+  .ed-wrap { max-width: 760px; margin: 0 auto; padding: 24px 16px 8px; }
+  .ed-panel { background: var(--ed-panel); border: 1px solid var(--ed-line); border-radius: 12px; padding: 20px 22px 18px; }
+  .ed-kicker { margin: 0; font-size: 11px; font-weight: 700; letter-spacing: 1.4px; color: #087F7B; text-transform: uppercase; }
+  .ed-title { margin: 4px 0 2px; font-size: 21px; line-height: 1.25; color: #075653; }
+  .ed-intro { margin: 0 0 16px; color: var(--ed-muted); line-height: 1.5; }
+  .ed-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 14px; }
+  .ed-full { grid-column: 1 / -1; }
+  .ed-field label { display: block; font-size: 12px; font-weight: 600; color: var(--ed-muted); margin-bottom: 5px; }
+  .ed-field input, .ed-field select, .ed-field textarea {
+    width: 100%; font: inherit; color: #1F2733; background: #FFF; border: 1px solid var(--ed-line);
+    border-radius: 8px; padding: 9px 11px; }
+  .ed-field textarea { min-height: 170px; resize: vertical; line-height: 1.5; }
+  .ed-field input:focus, .ed-field select:focus, .ed-field textarea:focus { outline: 2px solid var(--ed-focus); outline-offset: -1px; border-color: var(--ed-focus); }
+  .ed-row { display: flex; gap: 8px; }
+  .ed-row > input { flex: 1; min-width: 0; }
+  .ed-greet { display: grid; grid-template-columns: 110px 1fr; gap: 8px; }
+  .ed-hint { margin: 5px 0 0; font-size: 12px; color: var(--ed-muted); }
+  .ed-field input.ed-invalid { border-color: var(--ed-warn); background: #FFF6E5; }
+  .ed-hint.warn { color: var(--ed-warn); font-weight: 600; }
+  .ed-pills { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 7px; }
+  .ed-pills-label { font-size: 11.5px; color: var(--ed-muted); }
+  .ed-pill { font: inherit; font-size: 11.5px; color: #075653; background: #EEF7F6; border: 1px solid var(--ed-line);
+    border-radius: 999px; padding: 3px 10px; cursor: pointer; text-align: left; }
+  .ed-pill:hover { background: #DFF0EE; border-color: #B3D3D0; }
+  .ed-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--ed-line); }
+  .ed-btn { font: inherit; font-weight: 600; border-radius: 8px; padding: 10px 16px; cursor: pointer; border: 1px solid var(--ed-line); background: #FFF; color: #1F2733; }
+  .ed-btn:hover { background: #F4F7F7; }
+  .ed-btn-primary { background: var(--ed-primary); border-color: var(--ed-primary); color: #FFF; }
+  .ed-btn-primary:hover { background: var(--ed-primary); filter: brightness(1.08); }
+  .ed-btn-dark { background: #075653; border-color: #075653; color: #FFF; }
+  .ed-btn-dark:hover { background: #0A6F6A; }
+  .ed-btn-small { padding: 8px 12px; font-size: 13px; white-space: nowrap; }
+  .ed-status { font-size: 13px; color: var(--ed-muted); min-height: 18px; }
+  .ed-status.ok { color: var(--ed-ok); } .ed-status.warn { color: var(--ed-warn); }
+  .ed-howto { margin: 12px 0 0; font-size: 12.5px; color: var(--ed-muted); line-height: 1.5; }
+  .ed-howto kbd { font-family: inherit; font-size: 11.5px; border: 1px solid var(--ed-line); border-bottom-width: 2px; border-radius: 4px; padding: 0 5px; background: #FFF; }
+  .ed-preview-head { max-width: 760px; margin: 0 auto; padding: 18px 16px 8px; display: flex; justify-content: space-between; align-items: baseline; }
+  .ed-preview-head h2 { margin: 0; font-size: 13px; letter-spacing: 1.2px; text-transform: uppercase; color: var(--ed-muted); }
+  .ed-stale { font-size: 12.5px; color: var(--ed-warn); display: none; }
+  .ed-flyer { max-width: 680px; margin: 0 auto 40px; padding: 0 16px; }
+  @media (max-width: 560px) { .ed-grid { grid-template-columns: 1fr; } .ed-panel { padding: 16px; } }
+</style>
+</head>
+<body class="ed-body">
+
+<div class="ed-wrap">
+  <div class="ed-panel">
+    <p class="ed-kicker" id="ed-kicker"></p>
+    <h1 class="ed-title" id="ed-title"></h1>
+    <p class="ed-intro" id="ed-intro"></p>
+
+    <div class="ed-grid">
+      <div class="ed-field ed-full">
+        <label for="f-subject">Email subject</label>
+        <div class="ed-row">
+          <input id="f-subject" type="text" />
+          <button class="ed-btn ed-btn-small" id="btn-subject" type="button">Copy subject</button>
+        </div>
+        <div class="ed-pills" id="subject-pills"><span class="ed-pills-label">Suggested:</span></div>
+      </div>
+
+      <div class="ed-field">
+        <label for="f-name">Recipient name</label>
+        <div class="ed-greet">
+          <select id="f-greeting" aria-label="Greeting"><option>Hi</option><option>Hello</option><option>Dear</option></select>
+          <input id="f-name" type="text" />
+        </div>
+        <p class="ed-hint" id="hint-name"></p>
+      </div>
+
+      <div class="ed-field">
+        <label for="f-preset">Starting message</label>
+        <select id="f-preset"></select>
+        <p class="ed-hint">Choosing one replaces the text in the message box.</p>
+      </div>
+
+      <div class="ed-field ed-full">
+        <label for="f-message">Message (edit freely; leave a blank line between paragraphs)</label>
+        <textarea id="f-message"></textarea>
+      </div>
+
+      <div class="ed-field">
+        <label for="f-signoff">Sign-off</label>
+        <input id="f-signoff" type="text" list="signoff-list" />
+        <datalist id="signoff-list">
+          <option value="Best regards,"></option><option value="Warm regards,"></option><option value="Regards,"></option>
+          <option value="With warm wishes,"></option><option value="Kind regards,"></option><option value="Thanks and regards,"></option>
+        </datalist>
+      </div>
+
+      <div class="ed-field">
+        <label for="f-sender">Your name</label>
+        <input id="f-sender" type="text" placeholder="e.g. your name" />
+        <p class="ed-hint">Remembered on this computer for next time.</p>
+      </div>
+
+      <div class="ed-field ed-full">
+        <label for="f-title">Your title / company (optional)</label>
+        <input id="f-title" type="text" placeholder="e.g. CEO, Reubro International" />
+      </div>
+
+      <div class="ed-field">
+        <label for="f-web1">Website (optional)</label>
+        <input id="f-web1" type="text" placeholder="e.g. www.reubro.com" />
+      </div>
+      <div class="ed-field">
+        <label for="f-phone">Mobile / WhatsApp (optional)</label>
+        <input id="f-phone" type="text" placeholder="e.g. +91 98765 43210" />
+      </div>
+      <div class="ed-field ed-full">
+        <label for="f-email">Email (optional)</label>
+        <input id="f-email" type="email" placeholder="e.g. philip@reubro.com" />
+      </div>
+      <p class="ed-hint ed-full" style="margin-top:-6px;">Each filled-in detail appears on its own line under your name; blank ones are left out. <strong>SendGrid merge tags:</strong> you can type <code>{{first_name}}</code> in the recipient name box and copy the HTML for SendGrid; SendGrid fills it in for each contact.</p>
+    </div>
+
+    <div class="ed-actions">
+      <button class="ed-btn ed-btn-primary" id="btn-generate" type="button">Generate flyer</button>
+      <button class="ed-btn ed-btn-dark" id="btn-copy" type="button">Copy flyer for Gmail</button>
+      <button class="ed-btn ed-btn-dark" id="btn-html" type="button">Copy HTML for SendGrid</button>
+      <button class="ed-btn" id="btn-download" type="button">Download .html</button>
+      <span class="ed-status" id="status" role="status" aria-live="polite"></span>
+    </div>
+    <p class="ed-howto">
+    <strong>Gmail:</strong> click Compose, paste the subject, click in the message body and press <kbd>Ctrl</kbd>+<kbd>V</kbd> (<kbd>&#8984;</kbd>+<kbd>V</kbd> on a Mac). The footer then says &ldquo;reply UNSUBSCRIBE&rdquo;.<br />
+    <strong>SendGrid:</strong> click &ldquo;Copy HTML for SendGrid&rdquo; (or Download), then paste into the Code Editor of a Single Send or Dynamic Template. The footer then uses SendGrid&rsquo;s <code>{{{unsubscribe}}}</code> link. Send a test to yourself first.</p>
+  </div>
+</div>
+
+<div class="ed-preview-head">
+  <h2>Flyer preview</h2>
+  <span class="ed-stale" id="stale">You have unsaved edits. Click Generate to update the preview.</span>
+</div>
+<div class="ed-flyer" id="flyer"></div>
+
+<script>
+const CFG = {"pageTitle": "Kitchen Hub · Brand Partner Flyers · Flyer 1 of 3 (personalized)", "kicker": "Kitchen Hub · Brand Partner Flyers · Flyer 1 of 3", "intro": "Flyer 1 of 3: Your brand, in her kitchen. Explains the app and the idea of a Kitchen Hub under the company’s own brand name. Add a personal note, click Generate, then copy for Gmail or copy the HTML for SendGrid.", "subjects": ["Your pickles. Her kitchen. Every day.", "Put your brand on an app homemakers open every day", "An app with your brand name, for your customers"], "greeting": "Hello", "namePlaceholder": "e.g. Mr. Nair, or leave blank", "signoff": "Best regards,", "messages": [{"label": "Warm intro (default)", "text": "I am writing from Reubro International. We have built Kitchen Hub, an app that homemakers open every day to manage their pantry, expiry dates and shopping list.\n\nWe would like to make a copy of it under your own brand name, so that your products are part of her kitchen every day. Please have a look below."}, {"label": "Short and direct", "text": "Would your customers use an app with your brand name on it every day? Kitchen Hub is an app homemakers already use to run their kitchens, and we can build it for you under your own name.\n\nA quick look is below."}, {"label": "For pickle makers", "text": "Your pickles are already on her shelf. With Kitchen Hub, your brand can be on her phone too, every day, and not only when she buys a jar.\n\nWe make a copy of the app under your brand name. Please see how it looks below."}, {"label": "For spice brands", "text": "Your masalas are already in her kitchen. With Kitchen Hub, your brand can be on her phone too, every day, and not only on the day she shops.\n\nWe make a copy of the app under your brand name. Please see how it looks below."}], "docTitle": "Kitchen Hub: Your Brand, in Her Kitchen, Every Single Day", "preheader": "Homemakers open Kitchen Hub every day. We can build it for you under your own brand name.", "storageKey": "kh_brand"};
+const PARTS = {"HEADER": "          <!-- ══════════ HEADER (Kitchen Hub x Your Brand) ══════════ -->\n          <tr>\n            <td bgcolor=\"#FFFFFF\" style=\"background-color:#FFFFFF; padding:14px 22px;\">\n              <table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\">\n                <tr>\n                  <td valign=\"middle\" width=\"54\" style=\"width:54px;\">\n                    <a href=\"https://kitchenhubapp.com\" target=\"_blank\" style=\"text-decoration:none;\">\n                      <img src=\"https://shilpa-reubro.github.io/reubro-flyers/kitchen-hub/images/kitchen_hub_logo.png\" alt=\"Kitchen Hub\" width=\"54\" height=\"54\" style=\"display:block; border:0; width:54px; height:54px; border-radius:11px;\" />\n                    <\/a>\n                  <\/td>\n                  <td valign=\"middle\" style=\"padding-left:12px;\">\n                    <p style=\"margin:0; font-family:'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif; font-size:21px; font-weight:700; line-height:24px; color:#09827D;\">Kitchen Hub<\/p>\n                    <p style=\"margin:2px 0 0 0; font-family:'Trebuchet MS', Helvetica, Arial, sans-serif; font-size:11px; line-height:15px; color:#516264;\">by Reubro International<\/p>\n                  <\/td>\n                  <td class=\"chip-m\" valign=\"middle\" align=\"right\">\n                    <table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" align=\"right\"><tr>\n                      <td bgcolor=\"#FFFFFF\" style=\"background-color:#FFFFFF; border:1px dashed #09827D; border-radius:8px; padding:8px 12px; font-family:'Trebuchet MS', Helvetica, Arial, sans-serif; font-size:11px; font-weight:700; line-height:14px; letter-spacing:1.4px; color:#09827D; text-transform:uppercase; white-space:nowrap;\">&#215;&nbsp; Your brand here<\/td>\n                    <\/tr><\/table>\n                  <\/td>\n                <\/tr>\n              <\/table>\n            <\/td>\n          <\/tr>\n          <tr><td height=\"6\" bgcolor=\"#3CC4BA\" style=\"height:6px; background-color:#3CC4BA; font-size:0; line-height:0;\">&nbsp;<\/td><\/tr>\n", "ROWS": "\n          <!-- ══════════ HERO (deep green): headline, then the same app in three brands ══════════ -->\n          <tr>\n            <td class=\"px-m\" bgcolor=\"#053F3D\" style=\"background-color:#053F3D; padding:36px 32px 0 32px;\">\n              <p style=\"margin:0; font-family:'Trebuchet MS', Helvetica, Arial, sans-serif; font-size:11px; font-weight:700; line-height:16px; letter-spacing:1.6px; color:#3CC4BA; text-transform:uppercase;\">Brand partner series &#183; 1 of 3<\/p>\n                    <h1 class=\"h1-m\" style=\"margin:12px 0 0 0; font-family:'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif; font-size:40px; font-weight:700; line-height:46px; color:#FFFFFF;\">Your Brand, in Her Kitchen.<br /><span style=\"color:#3CC4BA; font-style:italic;\">Every Single Day.<\/span><\/h1>\n                    <p style=\"margin:14px 0 0 0; font-family:'Trebuchet MS', Helvetica, Arial, sans-serif; font-size:15px; font-weight:400; line-height:25px; color:#D5F2EF;\">The app she opens every morning, with your name on it.<\/p>\n            <\/td>\n          <\/tr>\n          <tr>\n            <td align=\"center\" bgcolor=\"#053F3D\" style=\"background-color:#053F3D; padding:14px 0 0 0; font-size:0; line-height:0;\">\n              <img src=\"https://shilpa-reubro.github.io/reubro-flyers/kitchen-hub/images/kh_brand_phones_trio.jpg\"\n                   alt=\"The same Kitchen Hub app shown three times, each with its own brand colours, logo and festive offer banner\" width=\"600\"\n                   style=\"display:block; border:0; width:100%; max-width:600px; height:auto;\" />\n            <\/td>\n          <\/tr>\n\n          <!-- ══════════ INTRO ══════════ -->\n          <tr>\n            <td class=\"px-m\" bgcolor=\"#FFFFFF\" style=\"background-color:#FFFFFF; padding:30px 36px 6px 36px;\">\n              \n              <p style=\"margin:0px 0 0 0; font-family:'Trebuchet MS', Helvetica, Arial, sans-serif; font-size:15px; font-weight:400; line-height:25px; color:#334547;\">Every day, homemakers open Kitchen Hub to see what is in the pantry, what is about to expire and what to buy next. Your pickles and spices are already part of that routine. Now your brand can be part of it too, with an app that carries your own name.<\/p>\n            <\/td>\n          <\/tr>\n\n          <!-- ══════════ HER DAY (timeline + real app screen) ══════════ -->\n          <tr>\n            <td class=\"px-m\" bgcolor=\"#FFFFFF\" style=\"background-color:#FFFFFF; padding:24px 36px 34px 36px;\">\n              <p style=\"margin:0; font-family:'Trebuchet MS', Helvetica, Arial, sans-serif; font-size:11px; font-weight:700; line-height:16px; letter-spacing:1.6px; color:#09827D; text-transform:uppercase;\">Why she opens it every day<\/p>\n              <h2 class=\"h2-m\" style=\"margin:6px 0 0 0; font-family:'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif; font-size:28px; font-weight:700; line-height:34px; color:#0F2A29;\">Her day with Kitchen Hub<\/h2>\n              <table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"margin-top:20px;\">\n                <tr>\n                  <td class=\"stack\" valign=\"top\" width=\"332\" style=\"width:332px;\">\n                    <table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\">\n                <tr>\n                  <td width=\"30\" valign=\"top\" style=\"width:30px; padding-top:3px;\"><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td width=\"14\" height=\"14\" bgcolor=\"#09827D\" style=\"width:14px; height:14px; background-color:#09827D; border-radius:7px; border:2px solid #E4F4F2; font-size:0; line-height:0;\">&nbsp;<\/td><\/tr><\/table><\/td>\n                  <td valign=\"top\">\n                    <p style=\"margin:0; font-family:'Trebuchet MS', Helvetica, Arial, sans-serif; font-size:11px; font-weight:700; line-height:16px; letter-spacing:1.6px; color:#09827D; text-transform:uppercase;\">Morning<\/p>\n                    <p style=\"margin:3px 0 0 0; font-family:'Trebuchet MS', Helvetica, Arial, sans-serif; font-size:15px; font-weight:400; line-height:23px; color:#334547;\">She opens the app to see what is about to expire.<\/p>\n                  <\/td>\n                <\/tr>\n                <tr>\n                  <td width=\"30\" style=\"width:30px;\"><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" style=\"margin-left:6px;\"><tr><td width=\"2\" height=\"20\" bgcolor=\"#BFE0DC\" style=\"width:2px; height:20px; background-color:#BFE0DC; font-size:0; line-height:0;\">&nbsp;<\/td><\/tr><\/table><\/td>\n                  <td style=\"font-size:0; line-height:0;\">&nbsp;<\/td>\n                <\/tr>\n                <tr>\n                  <td width=\"30\" valign=\"top\" style=\"width:30px; padding-top:3px;\"><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td width=\"14\" height=\"14\" bgcolor=\"#09827D\" style=\"width:14px; height:14px; background-color:#09827D; border-radius:7px; border:2px solid #E4F4F2; font-size:0; line-height:0;\">&nbsp;<\/td><\/tr><\/table><\/td>\n                  <td valign=\"top\">\n                    <p style=\"margin:0; font-family:'Trebuchet MS', Helvetica, Arial, sans-serif; font-size:11px; font-weight:700; line-height:16px; letter-spacing:1.6px; color:#09827D; text-transform:uppercase;\">Midday<\/p>\n                    <p style=\"margin:3px 0 0 0; font-family:'Trebuchet MS', Helvetica, Arial, sans-serif; font-size:15px; font-weight:400; line-height:23px; color:#334547;\">A masala or a pickle runs low, and it goes straight onto her shopping list.<\/p>\n                  <\/td>\n                <\/tr>\n                <tr>\n                  <td width=\"30\" style=\"width:30px;\"><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" style=\"margin-left:6px;\"><tr><td width=\"2\" height=\"20\" bgcolor=\"#BFE0DC\" style=\"width:2px; height:20px; background-color:#BFE0DC; font-size:0; line-height:0;\">&nbsp;<\/td><\/tr><\/table><\/td>\n                  <td style=\"font-size:0; line-height:0;\">&nbsp;<\/td>\n                <\/tr>\n                <tr>\n                  <td width=\"30\" valign=\"top\" style=\"width:30px; padding-top:3px;\"><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td width=\"14\" height=\"14\" bgcolor=\"#09827D\" style=\"width:14px; height:14px; background-color:#09827D; border-radius:7px; border:2px solid #E4F4F2; font-size:0; line-height:0;\">&nbsp;<\/td><\/tr><\/table><\/td>\n                  <td valign=\"top\">\n                    <p style=\"margin:0; font-family:'Trebuchet MS', Helvetica, Arial, sans-serif; font-size:11px; font-weight:700; line-height:16px; letter-spacing:1.6px; color:#09827D; text-transform:uppercase;\">At the shop<\/p>\n                    <p style=\"margin:3px 0 0 0; font-family:'Trebuchet MS', Helvetica, Arial, sans-serif; font-size:15px; font-weight:400; line-height:23px; color:#334547;\">She opens the list to buy what she needs, even without a signal.<\/p>\n                  <\/td>\n                <\/tr>\n                <tr>\n                  <td width=\"30\" style=\"width:30px;\"><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" style=\"margin-left:6px;\"><tr><td width=\"2\" height=\"20\" bgcolor=\"#BFE0DC\" style=\"width:2px; height:20px; background-color:#BFE0DC; font-size:0; line-height:0;\">&nbsp;<\/td><\/tr><\/table><\/td>\n                  <td style=\"font-size:0; line-height:0;\">&nbsp;<\/td>\n                <\/tr>\n                <tr>\n                  <td width=\"30\" valign=\"top\" style=\"width:30px; padding-top:3px;\"><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr><td width=\"14\" height=\"14\" bgcolor=\"#09827D\" style=\"width:14px; height:14px; background-color:#09827D; border-radius:7px; border:2px solid #E4F4F2; font-size:0; line-height:0;\">&nbsp;<\/td><\/tr><\/table><\/td>\n                  <td valign=\"top\">\n                    <p style=\"margin:0; font-family:'Trebuchet MS', Helvetica, Arial, sans-serif; font-size:11px; font-weight:700; line-height:16px; letter-spacing:1.6px; color:#09827D; text-transform:uppercase;\">Evening<\/p>\n                    <p style=\"margin:3px 0 0 0; font-family:'Trebuchet MS', Helvetica, Arial, sans-serif; font-size:15px; font-weight:400; line-height:23px; color:#334547;\">She sends the list to the family on WhatsApp.<\/p>\n                  <\/td>\n                <\/tr>\n                    <\/table>\n                    <p style=\"margin:20px 0 0 0; font-family:'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif; font-size:19px; font-style:italic; font-weight:700; line-height:26px; color:#09827D;\">With your own Kitchen Hub, your brand is on her screen every time.<\/p>\n                  <\/td>\n                  <td class=\"hide-m\" width=\"20\" style=\"width:20px; font-size:0; line-height:0;\">&nbsp;<\/td>\n                  <td class=\"stack center-m\" valign=\"top\" align=\"right\" width=\"170\" style=\"width:170px; font-size:0; line-height:0;\">\n                    <img class=\"img-fluid-m\" src=\"https://shilpa-reubro.github.io/reubro-flyers/kitchen-hub/images/kitchenhub_screnshot2.png\" alt=\"The Kitchen Hub inventory screen, with items, batches and expiry dates\" width=\"170\" height=\"326\"\n                         style=\"display:block; margin:0 0 0 auto; border:0; width:170px; height:326px;\" />\n                    <p style=\"margin:6px 0 0 0; font-family:'Trebuchet MS', Helvetica, Arial, sans-serif; font-size:11px; line-height:16px; color:#516264; text-align:center;\">The real app<\/p>\n                  <\/td>\n                <\/tr>\n              <\/table>\n            <\/td>\n          <\/tr>\n\n          <!-- ══════════ ONE APP, YOUR NAME ══════════ -->\n          <tr>\n            <td class=\"px-m\" bgcolor=\"#E4F4F2\" style=\"background-color:#E4F4F2; padding:32px 36px 28px 36px;\">\n              <p style=\"margin:0; font-family:'Trebuchet MS', Helvetica, Arial, sans-serif; font-size:11px; font-weight:700; line-height:16px; letter-spacing:1.6px; color:#09827D; text-transform:uppercase;\">The idea<\/p>\n              <h2 class=\"h2-m\" style=\"margin:6px 0 0 0; font-family:'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif; font-size:28px; font-weight:700; line-height:34px; color:#0F2A29;\">One app. Your name on it.<\/h2>\n              <p style=\"margin:10px 0 0 0; font-family:'Trebuchet MS', Helvetica, Arial, sans-serif; font-size:14px; font-weight:400; line-height:23px; color:#334547;\">We take Kitchen Hub and make a copy of it under your brand name. Your customers get an app that is clearly yours, and they use it every day.<\/p>\n              <table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"margin-top:18px;\">\n                <tr>\n                  <td bgcolor=\"#FFFFFF\" style=\"background-color:#FFFFFF; border-left:4px solid #3CC4BA; padding:16px 18px 7px 18px;\">\n                    <table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\">\n                      <tr>\n                  <td valign=\"top\" width=\"24\" style=\"width:24px; font-family:'Trebuchet MS', Helvetica, Arial, sans-serif; font-size:15px; font-weight:700; line-height:23px; color:#09827D;\">&#10003;<\/td>\n                  <td valign=\"top\" style=\"padding-bottom:9px; font-family:'Trebuchet MS', Helvetica, Arial, sans-serif; font-size:14px; font-weight:400; line-height:23px; color:#334547;\">Your name, logo and colours on every screen<\/td>\n                <\/tr>\n                      <tr>\n                  <td valign=\"top\" width=\"24\" style=\"width:24px; font-family:'Trebuchet MS', Helvetica, Arial, sans-serif; font-size:15px; font-weight:700; line-height:23px; color:#09827D;\">&#10003;<\/td>\n                  <td valign=\"top\" style=\"padding-bottom:9px; font-family:'Trebuchet MS', Helvetica, Arial, sans-serif; font-size:14px; font-weight:400; line-height:23px; color:#334547;\">Your own products and offers, shown to your customers<\/td>\n                <\/tr>\n                      <tr>\n                  <td valign=\"top\" width=\"24\" style=\"width:24px; font-family:'Trebuchet MS', Helvetica, Arial, sans-serif; font-size:15px; font-weight:700; line-height:23px; color:#09827D;\">&#10003;<\/td>\n                  <td valign=\"top\" style=\"padding-bottom:9px; font-family:'Trebuchet MS', Helvetica, Arial, sans-serif; font-size:14px; font-weight:400; line-height:23px; color:#334547;\">A complete working app, with pantry tracking, expiry alerts and a shopping list already built in<\/td>\n                <\/tr>\n                    <\/table>\n                  <\/td>\n                <\/tr>\n              <\/table>\n            <\/td>\n          <\/tr>\n\n          <!-- ══════════ PHOTO BANNER (mood picture before the final ask) ══════════ -->\n          <tr>\n            <td bgcolor=\"#E4F4F2\" style=\"background-color:#E4F4F2; font-size:0; line-height:0;\">\n              <img src=\"https://shilpa-reubro.github.io/reubro-flyers/kitchen-hub/images/kh_brand_photo_shelf.jpg\" alt=\"Glass jars of mango, lime and red chilli pickle with white Your Brand labels and green lids, beside white bowls of spices and fresh green leaves\" width=\"600\" height=\"230\"\n                   style=\"display:block; border:0; width:100%; max-width:600px; height:auto;\" />\n            <\/td>\n          <\/tr>\n          <tr>\n            <td class=\"px-m\" align=\"center\" bgcolor=\"#E4F4F2\" style=\"background-color:#E4F4F2; padding:16px 36px 20px 36px;\">\n              <p style=\"margin:0; font-family:'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif; font-size:18px; font-style:italic; font-weight:700; line-height:25px; color:#09827D;\">Your pickles and spices are already on her shelf.<\/p>\n            <\/td>\n          <\/tr>\n\n          <!-- ══════════ CTA ══════════ -->\n          <tr>\n            <td class=\"px-m\" align=\"center\" bgcolor=\"#053F3D\" style=\"background-color:#053F3D; padding:38px 32px 32px 32px;\">\n              <p style=\"margin:0 0 10px 0; font-family:'Trebuchet MS', Helvetica, Arial, sans-serif; font-size:12px; font-weight:700; line-height:18px; letter-spacing:1.6px; color:#3CC4BA; text-transform:uppercase;\">Your offer. Their full attention.<\/p>\n              <h2 class=\"h2-m\" style=\"margin:0; font-family:'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif; font-size:28px; font-weight:700; line-height:34px; color:#FFFFFF;\">Let&#8217;s Put Your Brand in Her Kitchen<\/h2>\n              <p style=\"margin:12px auto 0 auto; max-width:380px; font-family:'Trebuchet MS', Helvetica, Arial, sans-serif; font-size:14px; font-weight:400; line-height:23px; color:#D5F2EF;\">Book a short live demo and see Kitchen Hub with a brand name on it.<\/p>\n\n              <!-- Button: opens an email to marketing@reubro.com with the subject and form already filled in.\n                   To change the wording, edit the text after subject= and body= (spaces are written as %20, new lines as %0A). -->\n              <table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"margin-top:24px;\">\n                <tr>\n                  <td align=\"center\">\n                    <!--[if mso]>\n                    <v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"mailto:marketing@reubro.com?subject=Kitchen%20Hub%20branded%20app%3A%20demo%20request&amp;body=Hi%20Reubro%20team%2C%0A%0AWe%20would%20like%20to%20see%20a%20demo%20of%20a%20Kitchen%20Hub%20app%20under%20our%20own%20brand.%0A%0ACompany%20name%3A%20%0AProducts%20%28pickles%20/%20spices%20/%20both%29%3A%20%0AContact%20person%20and%20phone%3A%20%0A%0AThanks%2C%0A%5BYour%20name%5D\" style=\"height:46px; v-text-anchor:middle; width:200px;\" arcsize=\"50%\" stroke=\"f\" fillcolor=\"#3CC4BA\">\n                      <w:anchorlock/>\n                      <center style=\"color:#0F2A29; font-family:Arial, Helvetica, sans-serif; font-size:15px; font-weight:bold;\">Book a Demo<\/center>\n                    <\/v:roundrect>\n                    <![endif]-->\n                    <!--[if !mso]><!-->\n                    <a href=\"mailto:marketing@reubro.com?subject=Kitchen%20Hub%20branded%20app%3A%20demo%20request&amp;body=Hi%20Reubro%20team%2C%0A%0AWe%20would%20like%20to%20see%20a%20demo%20of%20a%20Kitchen%20Hub%20app%20under%20our%20own%20brand.%0A%0ACompany%20name%3A%20%0AProducts%20%28pickles%20/%20spices%20/%20both%29%3A%20%0AContact%20person%20and%20phone%3A%20%0A%0AThanks%2C%0A%5BYour%20name%5D\" target=\"_blank\"\n                       style=\"display:inline-block; width:200px; background-color:#3CC4BA; border-radius:999px; font-family:'Trebuchet MS', Helvetica, Arial, sans-serif; font-size:15px; font-weight:700; line-height:46px; text-align:center; color:#0F2A29; text-decoration:none; -webkit-text-size-adjust:none;\">Book a Demo<\/a>\n                    <!--<![endif]-->\n                  <\/td>\n                <\/tr>\n              <\/table>\n\n              <p style=\"margin:20px 0 0 0; font-family:'Trebuchet MS', Helvetica, Arial, sans-serif; font-size:13px; font-weight:400; line-height:22px; color:#D5F2EF;\">\n                See the app @ <a href=\"https://kitchenhubapp.com\" target=\"_blank\" style=\"color:#E8FFFD; text-decoration:underline;\">kitchenhubapp.com<\/a>\n              <\/p>\n            <\/td>\n          <\/tr>\n\n          <!-- ══════════ FOOTER ══════════ -->\n          <tr>\n            <td class=\"px-m\" align=\"center\" bgcolor=\"#053F3D\" style=\"background-color:#053F3D; border-top:1px solid #1B5F5C; padding:20px 32px 26px 32px;\">\n              <a href=\"https://www.reubro.com\" target=\"_blank\" style=\"text-decoration:none;\"><img src=\"https://shilpa-reubro.github.io/reubro-flyers/kitchen-hub/images/reubro_logo_white.png\" alt=\"Reubro International\" width=\"100\" height=\"41\" style=\"display:block; border:0; width:100px; height:41px; margin:0 auto 12px auto;\" /><\/a>\n              <p style=\"margin:0; font-family:'Trebuchet MS', Helvetica, Arial, sans-serif; font-size:11px; font-weight:400; line-height:18px; color:#A9D6D2;\">Reubro International, 39/3122, Near South Over Bridge, Valanjambalam, Kochi 682016, Kerala, India<\/p>\n              <p style=\"margin:6px 0 0 0; font-family:'Trebuchet MS', Helvetica, Arial, sans-serif; font-size:11px; font-weight:400; line-height:20px; color:#A9D6D2;\">\n                <span style=\"white-space:nowrap;\">&#169; 2026 Reubro International<\/span>\n                &nbsp;<span style=\"color:#5F8B89;\">|<\/span>&nbsp;\n                <a href=\"mailto:marketing@reubro.com?subject=Kitchen%20Hub%20branded%20app%3A%20demo%20request\" target=\"_blank\" style=\"color:#E8FFFD; text-decoration:none; white-space:nowrap;\">marketing&#64;reubro.com<\/a>\n                &nbsp;<span style=\"color:#5F8B89;\">|<\/span>&nbsp;\n                <a href=\"tel:+919847039733\" style=\"color:#E8FFFD; text-decoration:none; white-space:nowrap;\">+91 98470 39733<\/a>\n                &nbsp;<span style=\"color:#5F8B89;\">|<\/span>&nbsp;\n                <a href=\"https://www.reubro.com\" target=\"_blank\" style=\"color:#E8FFFD; text-decoration:none; white-space:nowrap;\">www.reubro.com<\/a>\n              <\/p>\n              <!-- Cold-outreach line: tells the reader why they got this email and how to opt out -->\n              <p style=\"margin:10px 0 0 0; font-family:'Trebuchet MS', Helvetica, Arial, sans-serif; font-size:11px; font-weight:400; line-height:18px; color:#A9D6D2;\">We are writing because your company makes pickles or spices. @@UNSUB@@<\/p>\n            <\/td>\n          <\/tr>\n\n", "STYLE": "\n    body { margin:0; padding:0; -webkit-text-size-adjust:100%; -ms-text-size-adjust:100%; }\n    img { -ms-interpolation-mode:bicubic; }\n    table { mso-table-lspace:0pt; mso-table-rspace:0pt; }\n    a[x-apple-data-detectors] { color:inherit !important; text-decoration:none !important; }\n    @media only screen and (max-width:620px) {\n      .wrap-pad { padding:0 !important; }\n      .container { width:100% !important; }\n      .px-m { padding-left:20px !important; padding-right:20px !important; }\n      .stack { display:block !important; width:100% !important; box-sizing:border-box !important; }\n      .gap-v { display:block !important; width:100% !important; height:14px !important; }\n      .hide-m { display:none !important; }\n      .center-m { text-align:center !important; }\n      .center-m img { margin:0 auto !important; }\n      .pt-m { padding-top:22px !important; }\n      .h1-m { font-size:32px !important; line-height:38px !important; }\n      .h2-m { font-size:24px !important; line-height:30px !important; }\n      .img-fluid-m { width:100% !important; max-width:300px !important; height:auto !important; }\n      .hero-pad-m { padding:30px 20px 0 20px !important; }\n      .tile { display:inline-block !important; width:48% !important; box-sizing:border-box !important; }\n      .chip-m { display:none !important; }\n    }\n", "WRAP_OPEN": "  <table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" bgcolor=\"#EEF2F2\" style=\"background-color:#EEF2F2;\">\n    <tr><td class=\"wrap-pad\" align=\"center\" valign=\"top\" style=\"padding:24px 0;\">\n      <!--[if mso]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"600\" align=\"center\"><tr><td><![endif]-->\n      <table role=\"presentation\" class=\"container\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"600\" bgcolor=\"#FFFFFF\" style=\"max-width:600px; width:100%; background-color:#FFFFFF;\">\n", "WRAP_CLOSE": "      <\/table>\n      <!--[if mso]><\/td><\/tr><\/table><![endif]-->\n    <\/td><\/tr>\n  <\/table>\n", "UNSUB_LINK": "If you would rather not hear from us, <a href=\"{{{unsubscribe}}}\" target=\"_blank\" style=\"color:#E8FFFD; text-decoration:underline;\">unsubscribe here<\/a>.", "UNSUB_PLACEHOLDER": "@@UNSUB@@", "PAGE_BG": "#EEF2F2", "FONT": "'Trebuchet MS', Helvetica, Arial, sans-serif"};
+const SITE = "https://kitchenhubapp.com/";
+const FONT = PARTS.FONT;
+const $ = (id) => document.getElementById(id);
+const SAVED_FIELDS = {
+  "f-sender": CFG.storageKey + "_sender", "f-title": CFG.storageKey + "_title", "f-web1": CFG.storageKey + "_web1",
+  "f-phone": CFG.storageKey + "_phone", "f-email": CFG.storageKey + "_email"
+};
+let stale = false;
+
+/* ---------- helpers ---------- */
+function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
+function linkify(escaped) {
+  return escaped.replace(/(?:https?:\/\/)?(?:www\.)?kitchenhubapp\.com(?:\/[^\s<]*)?/gi, function (m) {
+    const href = /^https?:/i.test(m) ? m : "https://" + m;
+    return '<a href="' + href + '" target="_blank" style="color:#09827D; font-weight:700; text-decoration:underline;">' + m + "</a>";
+  });
+}
+function getState() {
+  return { greeting: $("f-greeting").value, name: $("f-name").value.trim(), message: $("f-message").value, signoff: $("f-signoff").value.trim(),
+    sender: $("f-sender").value.trim(), title: $("f-title").value.trim(), web1: $("f-web1").value.trim(), phone: $("f-phone").value.trim(), email: $("f-email").value.trim() };
+}
+function greetingLine(s) {
+  if (s.name) return s.greeting + " " + s.name + ",";
+  return s.greeting === "Dear" ? "Dear [Name]," : s.greeting + ",";
+}
+function updateNameHint() { const g = $("f-greeting").value; $("hint-name").textContent = g === "Dear" ? "A name is required with \u201CDear\u201D." : "Leave blank to say just \u201C" + g + ",\u201D"; }
+function checkName() {
+  const missing = $("f-greeting").value === "Dear" && !$("f-name").value.trim();
+  $("f-name").classList.toggle("ed-invalid", missing); $("hint-name").classList.toggle("warn", missing);
+  if (missing) { setStatus("Please enter the recipient\u2019s name. It\u2019s required when the greeting is \u201CDear\u201D (or choose Hi or Hello).", "warn"); $("f-name").focus(); }
+  return !missing;
+}
+function webHref(w) { return /^https?:\/\//i.test(w) ? w : "https://" + w; }
+function phoneHref(ph) { return "tel:" + ph.replace(/[^\d+]/g, ""); }
+function signatureDetails(s) {
+  const out = [];
+  if (s.title) out.push({ text: s.title });
+  if (s.web1) out.push({ text: s.web1, href: webHref(s.web1) });
+  if (s.phone) out.push({ text: s.phone, href: phoneHref(s.phone), label: "Mobile / WhatsApp: " });
+  if (s.email) out.push({ text: s.email, href: "mailto:" + s.email, label: "Email: " });
+  return out;
+}
+function paragraphs(text) { return text.replace(/\r/g, "").trim().split(/\n\s*\n/).map((x) => x.trim()).filter(Boolean); }
+function p(style, html) { return '<p style="margin:0; font-family:' + FONT + "; " + style + '">' + html + "</p>"; }
+
+/* ---------- email HTML ---------- */
+function noteRow(s) {
+  const paras = paragraphs(s.message);
+  const msgHtml = paras.map((para, i) =>
+    p("margin:" + (i === paras.length - 1 ? "0" : "0 0 14px 0") + "; font-size:15px; font-weight:400; line-height:24px; color:#334547;",
+      linkify(esc(para)).replace(/\n/g, "<br />"))).join("");
+  const sig = [];
+  if (s.sender) sig.push('<strong style="font-weight:700; color:#0F2A29;">' + esc(s.sender) + "</strong>");
+  signatureDetails(s).forEach((it) => {
+    const val = it.href ? '<a href="' + esc(it.href) + '" target="_blank" style="color:#09827D; text-decoration:none;">' + esc(it.text) + "</a>" : esc(it.text);
+    sig.push('<span style="font-size:13px; line-height:20px; color:#516264;">' + (it.label ? esc(it.label) : "") + val + "</span>");
+  });
+  const signature = sig.length ? p("margin:20px 0 0 0; font-size:15px; font-weight:400; line-height:23px; color:#334547;", (s.signoff ? esc(s.signoff) + "<br />" : "") + sig.join("<br />")) : "";
+  return '<tr><td class="kh-px" align="left" bgcolor="#FFFFFF" style="background-color:#FFFFFF; padding:26px 36px 26px 36px; border-bottom:4px solid #3CC4BA;">' +
+    p("margin:0 0 14px 0; font-size:16px; font-weight:700; line-height:24px; color:#0F2A29;", esc(greetingLine(s))) + msgHtml + signature + "</td></tr>";
+}
+const UNSUB_REPLY = 'If you would rather not hear from us, simply reply with <strong style="font-weight:700;">UNSUBSCRIBE</strong>.';
+function tableHtml(s, unsubHtml, asDoc) {
+  const open = asDoc ? PARTS.WRAP_OPEN : PARTS.WRAP_OPEN.replace(/<!--\[if mso\]>[\s\S]*?<!\[endif\]-->\s*/g, "");
+  const close = asDoc ? PARTS.WRAP_CLOSE : "</table></td></tr></table>";
+  return open + PARTS.HEADER + noteRow(s) + PARTS.ROWS.split(PARTS.UNSUB_PLACEHOLDER).join(unsubHtml) + close;
+}
+function fullDocument(s) {
+  return '<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">\n' +
+    '<html xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office" lang="en">\n<head>\n' +
+    '<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />\n<meta name="viewport" content="width=device-width, initial-scale=1.0" />\n' +
+    '<meta name="x-apple-disable-message-reformatting" />\n<meta name="color-scheme" content="light only" />\n<meta name="supported-color-schemes" content="light only" />\n' +
+    "<title>" + CFG.docTitle + "<\/title>\n" +
+    '<!--[if mso]>\n<noscript><xml><o:OfficeDocumentSettings><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeDocumentSettings></xml></noscript>\n<style type="text/css">body, table, td, p, a, span, h1, h2, h3 { font-family:Arial, Helvetica, sans-serif !important; }<\/style>\n<![endif]-->\n' +
+    '<style type="text/css">' + PARTS.STYLE + "<\/style>\n<\/head>\n" +
+    '<body bgcolor="' + PARTS.PAGE_BG + '" style="margin:0; padding:0; background-color:' + PARTS.PAGE_BG + ';">\n' +
+    '<div style="display:none; max-height:0; overflow:hidden; mso-hide:all;">' + CFG.preheader + "</div>\n" +
+    tableHtml(s, PARTS.UNSUB_LINK, true) + "\n<\/body>\n<\/html>\n";
+}
+function buildPlain(s) {
+  const lines = [greetingLine(s), "", paragraphs(s.message).join("\n\n")];
+  const sig = (s.sender ? [s.sender] : []).concat(signatureDetails(s).map((d) => (d.label || "") + d.text));
+  if (sig.length) lines.push("", (s.signoff ? s.signoff + "\n" : "") + sig.join("\n"));
+  lines.push("", "See the app: " + SITE);
+  lines.push("", "If you would rather not hear from us, simply reply with UNSUBSCRIBE.");
+  return lines.join("\n");
+}
+
+/* ---------- UI ---------- */
+function setStatus(msg, kind) { const el = $("status"); el.textContent = msg; el.className = "ed-status" + (kind ? " " + kind : ""); }
+function setStale(v) { stale = v; $("stale").style.display = v ? "inline" : "none"; }
+function render() { $("flyer").innerHTML = tableHtml(getState(), UNSUB_REPLY); setStale(false); }
+function storeSender() { try { Object.keys(SAVED_FIELDS).forEach((id) => localStorage.setItem(SAVED_FIELDS[id], $(id).value.trim())); } catch (e) {} }
+
+async function copyRich(html, plain) {
+  try {
+    if (!window.ClipboardItem || !navigator.clipboard || !navigator.clipboard.write) throw new Error("no rich clipboard");
+    await navigator.clipboard.write([new ClipboardItem({ "text/html": new Blob([html], { type: "text/html" }), "text/plain": new Blob([plain], { type: "text/plain" }) })]);
+    return true;
+  } catch (e) {
+    const sel = window.getSelection(); const range = document.createRange();
+    range.selectNodeContents($("flyer")); sel.removeAllRanges(); sel.addRange(range);
+    let ok = false; try { ok = document.execCommand("copy"); } catch (err) { ok = false; }
+    sel.removeAllRanges(); return ok;
+  }
+}
+async function copyText(text) {
+  try { await navigator.clipboard.writeText(text); return true; }
+  catch (e) {
+    const ta = document.createElement("textarea"); ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta); ta.select(); let ok = false; try { ok = document.execCommand("copy"); } catch (err) {}
+    ta.remove(); return ok;
+  }
+}
+
+function init() {
+  document.title = CFG.pageTitle;
+  $("ed-kicker").textContent = CFG.kicker;
+  $("ed-title").textContent = CFG.docTitle.replace(" | Kitchen Hub", "") + " (personalized)";
+  $("ed-intro").textContent = CFG.intro;
+  $("f-subject").value = CFG.subjects[0];
+  $("f-greeting").value = CFG.greeting;
+  $("f-name").placeholder = CFG.namePlaceholder;
+  updateNameHint();
+  $("f-signoff").value = CFG.signoff;
+  CFG.subjects.forEach((subj) => {
+    const btn = document.createElement("button"); btn.type = "button"; btn.className = "ed-pill"; btn.textContent = subj;
+    btn.addEventListener("click", () => { $("f-subject").value = subj; setStatus("Subject updated.", "ok"); });
+    $("subject-pills").appendChild(btn);
+  });
+  CFG.messages.forEach((m, i) => { const o = document.createElement("option"); o.value = String(i); o.textContent = m.label; $("f-preset").appendChild(o); });
+  $("f-message").value = CFG.messages[0].text;
+  try { Object.keys(SAVED_FIELDS).forEach((id) => { const v = localStorage.getItem(SAVED_FIELDS[id]); if (v) $(id).value = v; }); } catch (e) {}
+
+  $("f-preset").addEventListener("change", (e) => { $("f-message").value = CFG.messages[Number(e.target.value)].text; setStale(true); setStatus(""); });
+  ["f-greeting", "f-name", "f-message", "f-signoff"].concat(Object.keys(SAVED_FIELDS)).forEach((id) => $(id).addEventListener("input", () => { setStale(true); setStatus(""); }));
+  Object.keys(SAVED_FIELDS).forEach((id) => $(id).addEventListener("change", storeSender));
+  $("f-greeting").addEventListener("change", () => { updateNameHint(); $("f-name").classList.remove("ed-invalid"); $("hint-name").classList.remove("warn"); });
+  $("f-name").addEventListener("input", () => { $("f-name").classList.remove("ed-invalid"); $("hint-name").classList.remove("warn"); });
+
+  $("btn-generate").addEventListener("click", () => { if (!checkName()) return; render(); storeSender(); setStatus("Flyer updated.", "ok"); });
+  $("btn-copy").addEventListener("click", async () => {
+    if (!checkName()) return; render(); storeSender();
+    const s = getState();
+    if (!paragraphs(s.message).length) { setStatus("The message is empty. Add a message first.", "warn"); return; }
+    const ok = await copyRich($("flyer").innerHTML, buildPlain(s));
+    if (!ok) { setStatus("Copy didn\u2019t work in this browser. Select the preview below and press Ctrl+C.", "warn"); return; }
+    const tips = []; if (!s.name) tips.push("no recipient name"); if (!s.sender) tips.push("no sender name");
+    setStatus(tips.length ? "Copied, but note: " + tips.join(" and ") + "." : "Copied! Paste it into the Gmail message body.", tips.length ? "warn" : "ok");
+  });
+  $("btn-html").addEventListener("click", async () => {
+    if (!checkName()) return; render(); storeSender();
+    const ok = await copyText(fullDocument(getState()));
+    setStatus(ok ? "HTML copied. Paste it into the SendGrid code editor." : "Couldn\u2019t copy. Use Download .html instead.", ok ? "ok" : "warn");
+  });
+  $("btn-download").addEventListener("click", () => {
+    if (!checkName()) return; render(); storeSender();
+    const blob = new Blob([fullDocument(getState())], { type: "text/html" });
+    const a = document.createElement("a"); a.href = URL.createObjectURL(blob);
+    a.download = "kitchen-hub-1-concept-personalized-sendgrid.html";
+    document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+    setStatus("Downloaded.", "ok");
+  });
+  $("btn-subject").addEventListener("click", async () => { const ok = await copyText($("f-subject").value); setStatus(ok ? "Subject copied." : "Couldn\u2019t copy the subject. Select it and press Ctrl+C.", ok ? "ok" : "warn"); });
+  render();
+}
+init();
+</script>
+</body>
+</html>
